@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"C:\\\\Users\\\\smrel\\\\Downloads\\\\shelqatian GPT\" status)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\smrel\\\\Downloads\\\\shelqatian GPT\" -Force)",
+      "Bash(Select-Object Name)"
+    ]
+  }
+}
